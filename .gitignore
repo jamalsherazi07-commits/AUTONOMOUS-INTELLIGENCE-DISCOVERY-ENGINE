@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.venv/
+venv/
+dist/
+build/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# AETHER runtime artifacts & local stores
+.aether_store/
+*.db
+*.sqlite3
+
+# Node / Dashboard
+dashboard/node_modules/
+dashboard/dist/
+.env
+.env.*
